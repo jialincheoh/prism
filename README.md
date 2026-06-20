@@ -10,7 +10,13 @@ A native SwiftUI app demonstrating three on-device ML techniques working togethe
 |---|---|---|---|
 | ![Gallery](screenshots/01_gallery.png) | ![Search](screenshots/02_search.png) | ![Similar](screenshots/03_similar.png) | ![Albums](screenshots/04_albums.png) |
 
-*Search "forest" ranks forest > mountains > ocean by meaning; tapping a photo shows nearest neighbors with cosine scores; Smart Albums are unsupervised clusters over the image embeddings.*
+The same techniques generalize across scenes — search ranks by meaning, and "visually similar" surfaces nearest neighbors with their cosine scores:
+
+| Semantic search · "sunset" | Visually similar · city |
+|---|---|
+| ![Search sunset](screenshots/06_search_sunset.png) | ![Similar city](screenshots/05_similar_city.png) |
+
+*"forest"/"sunset" rank matching scenes first by meaning; tapping a photo shows nearest neighbors by cosine similarity over on-device embeddings; Smart Albums are unsupervised k-means clusters.*
 
 ## On-device ML
 
